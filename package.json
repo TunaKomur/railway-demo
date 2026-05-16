@@ -1,0 +1,19 @@
+{
+  "name": "railway-demo",
+  "version": "1.0.0",
+  "description": "Railway PaaS Demo - Task Manager API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["railway", "demo", "postgresql"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  }
+}
